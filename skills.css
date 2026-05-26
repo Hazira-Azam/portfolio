@@ -1,0 +1,46 @@
+
+
+.skills-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 3.5rem;
+  margin-bottom: 50px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+}
+
+.skill-item {
+  width: 200px;
+  text-align: center;
+}
+
+.skill-item img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* ✅ Filter removed to fix display issue */
+}
+
+.skill-item h3 {
+  color: #B8CFCE;
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.skill-item p {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #EAEFEF;
+}

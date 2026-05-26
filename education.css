@@ -1,0 +1,110 @@
+/* Timeline Container */
+.timeline-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  padding: 50px 0;
+ ;
+}
+
+/* Vertical Line in Center */
+.timeline-container::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 100%;
+  background-color: #EAEFEF;
+}
+
+/* Timeline Items */
+.timeline-item1,
+.timeline-item2,
+.timeline-item3 {
+  position: relative;
+  width: 100%;
+  display: flex;
+  padding: 20px 0; /* 🔧 Reduced spacing */
+}
+
+/* Alternate positioning */
+.timeline-item1,
+.timeline-item3 {
+  justify-content: flex-end;
+}
+
+.timeline-item2 {
+  justify-content: flex-start;
+}
+
+/* Common Content Box Style */
+.content1,
+.content3 {
+  width: 300px;
+  background-color: #B8CFCE;
+  border-radius: 15px;
+  padding: 20px;
+  border: 2px solid  #333446;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: #333446; /* Text color */
+  font-family: 'Poppins', sans-serif;
+  animation : fadeSlideRight 1.5s ease-out forwards;
+  box-shadow:
+  0 0 10px #EAEFEF,
+  0 0 20px #EAEFEF,
+  0 0 30px #EAEFEF;
+}
+.content2{
+    width: 300px;
+  background-color: #B8CFCE;
+  border-radius: 15px;
+  padding: 20px;
+  border: 2px solid  #333446;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: #333446; /* Text color */
+  font-family: 'Poppins', sans-serif;
+  animation : fadeSlideLeft 1.5s ease-out forwards;
+    box-shadow:
+  0 0 10px #EAEFEF,
+  0 0 20px #EAEFEF,
+  0 0 30px #EAEFEF;
+  
+}
+
+/* Headings */
+.content1 h3,
+.content2 h3,
+.content3 h3 {
+  color: #7F8CAA;
+  margin-bottom: 10px;
+}
+
+/* Centered Year Label */
+.year {
+  position: absolute;
+  top: 50%; /* vertically centered with the box */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #EAEFEF;
+  color: #333446;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 2px solid #B8CFCE;
+  z-index: 2;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+
+.content1:hover,
+.content2:hover,
+.content3:hover {
+  box-shadow: 0 0 10px #333446, 0 0 20px #333446, 0 0 30px #333446;
+  transition: box-shadow 0.3s ease;
+}
+

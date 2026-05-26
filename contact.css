@@ -1,0 +1,92 @@
+.contact-header {
+  text-align: center;
+}
+
+.contact-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  color: #B8CFCE;
+}
+
+.quote {
+  color: #B8CFCE;
+  font-style: italic;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.contact-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+.contact-methods, .contact-form {
+  background-color: #333446;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 15px #7F8CAA;
+  width: 320px;
+}
+
+.contact-methods h2, .contact-form h2 {
+  color: #7F8CAA;
+  margin-bottom: 20px;
+}
+
+.contact-methods ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-methods li {
+  margin: 15px 0;
+  font-size: 1.6rem;
+}
+
+.contact-methods a {
+  color: #B8CFCE;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-methods a:hover {
+  color: #EAEFEF;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background-color: #EAEFEF;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-form button {
+  background-color: #7F8CAA;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #B8CFCE;
+  color: #333;
+}
+
+.contact-footer {
+  text-align: center;
+  padding: 30px;
+  font-style: italic;
+  color: #B8CFCE;
+}
